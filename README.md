@@ -110,16 +110,22 @@ open_to:   Software Engineering · Cloud Infrastructure · DevOps / SRE
 | **Shell Automation (→ github.com)** | Collection of shell scripts for server and deployment tasks that shouldn't be done by hand twice. Automates backups, patching, deployments. | Bash, Linux |
 | **DSA (→ github.com)** | Data structures and algorithms practice in Java. Problem solving and algorithm optimization. | Java |
 
-<p align="center"><a href="https://github.com/omghewade?tab=repositories"><b>→ all 28 repositories</b></a></p>
+<p align="center"><a href="https://github.com/omghewade?tab=repositories"><b>→ all repositories</b></a></p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omghewade&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=0078D4&icon_color=0078D4&text_color=333&bg_color=fff" alt="GitHub Stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omghewade/omghewade/output/stats-dark.svg">
+    <img src="https://raw.githubusercontent.com/omghewade/omghewade/output/stats.svg" alt="GitHub Stats">
+  </picture>
   <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omghewade&layout=compact&hide_border=true&title_color=0078D4&text_color=333&bg_color=fff" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omghewade/omghewade/output/languages-dark.svg">
+    <img src="https://raw.githubusercontent.com/omghewade/omghewade/output/languages.svg" alt="Top Languages">
+  </picture>
   <br><br>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=omghewade&hide_border=true&stroke=0078D4&ring=0078D4&fire=0078D4&currStreakNum=0078D4&sideNums=0078D4&currStreakLabel=0078D4&sideLabels=555&dates=555&background=fff" alt="GitHub Streak" />
 </p>
