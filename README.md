@@ -127,7 +127,10 @@ open_to:   Software Engineering · Cloud Infrastructure · DevOps / SRE
     <img src="https://raw.githubusercontent.com/omghewade/omghewade/output/languages.svg" alt="Top Languages">
   </picture>
   <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=omghewade&hide_border=true&stroke=0078D4&ring=0078D4&fire=0078D4&currStreakNum=0078D4&sideNums=0078D4&currStreakLabel=0078D4&sideLabels=555&dates=555&background=fff" alt="GitHub Streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=omghewade&amp;background=0d1117&amp;border=30363d&amp;stroke=30363d&amp;ring=4aa8ff&amp;fire=4aa8ff&amp;currStreakNum=4aa8ff&amp;sideNums=4aa8ff&amp;currStreakLabel=4aa8ff&amp;sideLabels=c9d1d9&amp;dates=c9d1d9">
+    <img src="https://streak-stats.demolab.com/?user=omghewade&amp;background=ffffff&amp;border=d0d7de&amp;stroke=d0d7de&amp;ring=0078D4&amp;fire=0078D4&amp;currStreakNum=0078D4&amp;sideNums=0078D4&amp;currStreakLabel=0078D4&amp;sideLabels=555555&amp;dates=555555" alt="GitHub Streak">
+  </picture>
 </p>
 
 ---
